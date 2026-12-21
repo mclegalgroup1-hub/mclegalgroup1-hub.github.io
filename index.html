@@ -33,8 +33,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;600;700&display=swap"></noscript>
-<link rel="stylesheet" href="styles.css?v=20261221d">
+<link rel="stylesheet" href="styles.css?v=20261221e">
 <script>
+if('IntersectionObserver' in window)document.documentElement.classList.add('js');
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 gtag('consent','default',{analytics_storage:localStorage.getItem('mc_cookies')==='si'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
 gtag('js',new Date());gtag('config','G-DC8HP4112G');
@@ -77,15 +78,26 @@ addEventListener('load',function(){setTimeout(function(){var s=document.createEl
         <a class="btn" href="https://wa.me/573125276704?text=Hola%2C%20quiero%20solicitar%20una%20asesor%C3%ADa" target="_blank" rel="noopener">Solicita tu asesoría</a>
         <a class="link" href="#servicios">Ver servicios <span aria-hidden="true">→</span></a>
       </div>
+      <ul class="hero__trust">
+        <li><strong>Universidad Nacional</strong><span>Abogados formados en la UNAL</span></li>
+        <li><strong>100 % virtual</strong><span>Atendemos en toda Colombia</span></li>
+        <li><strong>Propuesta clara</strong><span>Alcance y honorarios antes de empezar</span></li>
+      </ul>
     </div>
-    <div class="hero__mark" aria-hidden="true"><img src="MC_05_isotipo_color_fondos_oscuros.svg" alt="" width="1080" height="1080" fetchpriority="high"></div>
+    <a class="hero__vis" href="#contenido" aria-label="Ver la serie Los abogados de las arepas">
+      <img src="v_obra.webp" alt="Arepa animada de la serie de MC Legal Group frente a una obra pública" width="560" height="700" fetchpriority="high" decoding="async">
+      <span class="hero__badge"><img src="MC_05_isotipo_color_fondos_oscuros.svg" alt="" width="40" height="40"><span><strong>Los abogados de las arepas</strong><small>Derecho explicado con humor</small></span></span>
+    </a>
   </div>
 </section>
 
 <section class="sec sec--light" id="servicios">
   <div class="wrap">
-    <p class="label">Áreas de asesoría</p>
-    <h2>Nuestros servicios <em>jurídicos.</em></h2>
+    <div class="sec-head">
+      <div><p class="label">Áreas de asesoría</p>
+      <h2>Nuestros servicios <em>jurídicos.</em></h2></div>
+      <p class="lead">Acompañamos a personas y empresas en los asuntos legales que más pesan en su día a día: los contratos, la empresa, los trabajadores y la relación con el Estado.</p>
+    </div>
     <div class="grid grid--3">
       <article class="svc">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M2 10l10-7 10 7z"/></svg>
@@ -142,8 +154,11 @@ addEventListener('load',function(){setTimeout(function(){var s=document.createEl
 
 <section class="sec sec--cream" id="proceso">
   <div class="wrap">
-    <p class="label">Cómo trabajamos</p>
-    <h2>Claro desde <em>el primer mensaje.</em></h2>
+    <div class="sec-head">
+      <div><p class="label">Cómo trabajamos</p>
+      <h2>Claro desde <em>el primer mensaje.</em></h2></div>
+      <p class="lead">Sin vueltas ni letra pequeña: sabes qué vamos a hacer, cuánto tarda y cuánto cuesta antes de empezar.</p>
+    </div>
     <ol class="steps">
       <li><span class="steps__n">1</span><h3>Nos cuentas tu caso</h3><p>Por WhatsApp o correo, con los documentos que tengas a mano.</p></li>
       <li><span class="steps__n">2</span><h3>Recibes una propuesta</h3><p>Antes de empezar conoces el alcance, el plazo y los honorarios.</p></li>
@@ -153,16 +168,16 @@ addEventListener('load',function(){setTimeout(function(){var s=document.createEl
 </section>
 
 <section class="sec sec--light" id="nosotros">
-  <div class="wrap two">
-    <div>
-      <p class="label">Quiénes somos</p>
-      <h2>Una firma joven,<br><em>hecha en Yopal.</em></h2>
-      <p>MC Legal Group nace en Casanare para acompañar a personas y empresas en lo que más se descuida: los contratos, los socios, los trabajadores, el cumplimiento normativo y la relación con el Estado.</p>
-      <p>Trabajamos con un modelo digital: atendemos de forma virtual en toda Colombia, sin que tengas que desplazarte y por los canales que ya usas.</p>
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="label">Quiénes somos</p>
+      <h2>Una firma joven,<br><em>hecha en Yopal.</em></h2></div>
+      <div><p>MC Legal Group nace en Casanare para acompañar a personas y empresas en lo que más se descuida: los contratos, los socios, los trabajadores, el cumplimiento normativo y la relación con el Estado.</p>
+      <p>Trabajamos con un modelo digital: atendemos de forma virtual en toda Colombia, sin que tengas que desplazarte y por los canales que ya usas.</p></div>
     </div>
-    <div class="duo">
-      <figure class="duo__p"><img src="socio_camilo.webp" alt="Camilo Andrés Marín Ramón" width="560" height="700" loading="lazy" decoding="async"><figcaption><strong>Camilo Andrés Marín Ramón</strong><small>Socio fundador · Egresado de Derecho, en espera de grado</small><p>Egresado de Derecho de la Universidad Nacional de Colombia, en espera de grado como abogado, y estudiante de la Especialización en Instituciones Jurídico Procesales de la misma universidad. Enfoque en derecho privado, procesal y contratación, con experiencia en litigios y arbitraje y en la elaboración de contratos y otrosíes.</p></figcaption></figure>
-      <figure class="duo__p"><img src="socio_juan.webp?v=2" alt="Juan Andrés Pérez Cotes" width="560" height="700" loading="lazy" decoding="async"><figcaption><strong>Juan Andrés Pérez Cotes</strong><small>Socio fundador · Abogado</small><p>Abogado de la Universidad Nacional de Colombia, con la Especialización en Derecho Constitucional terminada (en espera de grado). Investigador de los grupos Constitucionalismo Comparado y Menos Delitos, Mejor Justicia (UNAL) y coautor de dos publicaciones sobre la acción pública de inconstitucionalidad en Colombia. Con experiencia en la elaboración de contratos y otrosíes.</p></figcaption></figure>
+    <div class="team">
+      <figure class="team__p"><img src="socio_camilo.webp" alt="Camilo Andrés Marín Ramón" width="560" height="700" loading="lazy" decoding="async"><figcaption><strong>Camilo Andrés Marín Ramón</strong><small>Socio fundador · Egresado de Derecho, en espera de grado</small><p>Egresado de Derecho de la Universidad Nacional de Colombia, en espera de grado como abogado, y estudiante de la Especialización en Instituciones Jurídico Procesales de la misma universidad. Enfoque en derecho privado, procesal y contratación, con experiencia en litigios y arbitraje y en la elaboración de contratos y otrosíes.</p></figcaption></figure>
+      <figure class="team__p"><img src="socio_juan.webp?v=2" alt="Juan Andrés Pérez Cotes" width="560" height="700" loading="lazy" decoding="async"><figcaption><strong>Juan Andrés Pérez Cotes</strong><small>Socio fundador · Abogado</small><p>Abogado de la Universidad Nacional de Colombia, con la Especialización en Derecho Constitucional terminada (en espera de grado). Investigador de los grupos Constitucionalismo Comparado y Menos Delitos, Mejor Justicia (UNAL) y coautor de dos publicaciones sobre la acción pública de inconstitucionalidad en Colombia. Con experiencia en la elaboración de contratos y otrosíes.</p></figcaption></figure>
     </div>
   </div>
 </section>
@@ -233,6 +248,10 @@ addEventListener('load',function(){setTimeout(function(){var s=document.createEl
     if(h.includes('wa.me'))gtag('event','contacto_whatsapp',{ubicacion:(a.closest('section,header,footer')||{}).id||a.className});
     else if(h.startsWith('mailto:'))gtag('event','contacto_correo');
     else if(h.includes('instagram.com'))gtag('event','ver_instagram',{video:(a.querySelector('span')||{}).textContent||'perfil'});});
+  if(document.documentElement.classList.contains('js')){
+    const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.sec-head,.svc,.reel,.steps li,.team__p,.form,.contact').forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=((i%3)*90)+'ms';io.observe(el)});
+  }
   const f=document.getElementById('form'),m=f.querySelector('.form__msg');
   f.addEventListener('submit',async e=>{e.preventDefault();
     const d=Object.fromEntries(new FormData(f));
