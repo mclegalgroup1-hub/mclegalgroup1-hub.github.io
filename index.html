@@ -180,7 +180,7 @@ addEventListener('load',function(){setTimeout(function(){var s=document.createEl
       <li><small>Cobertura</small><span>Atención virtual en toda Colombia · Sede en Yopal, Casanare</span></li>
     </ul>
     </div>
-    <form class="form" id="form" action="https://formsubmit.co/mclegalgroup1@gmail.com" method="POST" novalidate>
+    <form class="form" id="form" action="https://docs.google.com/forms/d/e/1FAIpQLSeMH7IXX2KqpFByPJiqgGjl1i-8A5DtVrI5E4ELW0Yx47trbA/formResponse" method="POST" novalidate>
       <h3>Escríbenos tu caso</h3>
       <p class="form__sub">Te respondemos por el medio que prefieras.</p>
       <label>Nombre<input name="nombre" autocomplete="name" required maxlength="120"></label>
@@ -238,12 +238,8 @@ addEventListener('load',function(){setTimeout(function(){var s=document.createEl
     if(!d.email.trim()&&!d.whatsapp.trim()){m.textContent='Déjanos un correo o un WhatsApp para responderte.';return}
     if(!d.autorizacion){m.textContent='Necesitamos tu autorización para usar tus datos y responderte.';return}
     const b=f.querySelector('button');b.disabled=true;m.textContent='Enviando…';
-    const body={nombre:d.nombre,email:d.email,whatsapp:d.whatsapp,tema:d.tema,mensaje:d.mensaje,autorizacion:d.autorizacion,
-      _subject:'Nueva consulta desde la página web: '+d.tema,_template:'table',_captcha:'false'};
-    if(d.email)body._replyto=d.email;
-    try{const r=await fetch('https://formsubmit.co/ajax/mclegalgroup1@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)});
-      const j=await r.json().catch(()=>({}));
-      if(!r.ok||String(j.success)==='false')throw new Error(j.message||r.status);
+    const body=new URLSearchParams({'entry.1247278329':d.nombre,'entry.872136025':d.email,'entry.1570155962':d.whatsapp,'entry.831431218':d.tema,'entry.1489165876':d.mensaje,'entry.2024833620':'Sí autoriza (Ley 1581 de 2012)'});
+    try{await fetch(f.action,{method:'POST',mode:'no-cors',body});
       f.reset();m.textContent='¡Listo! Recibimos tu mensaje y te responderemos pronto.';gtag('event','generate_lead',{tema:d.tema});
     }catch(err){m.textContent='No se pudo enviar. Escríbenos por WhatsApp al 312 527 6704.'}
     b.disabled=false});
