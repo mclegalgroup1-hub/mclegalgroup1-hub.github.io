@@ -366,3 +366,6 @@ html{scroll-padding-top:108px}
 }
 .foot__ico{border:1.5px solid rgba(238,233,226,.28);background:rgba(238,233,226,.07)}
 .foot__redes a:hover .foot__ico{border-color:#EEE9E2;background:#EEE9E2;color:#07222A}
+
+/* Safari/iPhone: la foto no debe estirarse sobre el texto en una columna */
+@media (max-width:860px){.team__p{grid-template-rows:auto auto;align-items:start}.team__p>img{height:auto;min-height:0;display:block}}
