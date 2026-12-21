@@ -2,6 +2,9 @@
 <html lang="es-CO">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://docs.google.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; form-action https://docs.google.com; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script>if(window.top!==window.self){document.documentElement.style.display="none";try{window.top.location=window.location.href}catch(e){}}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MC Legal Group | Abogados en Colombia · Compliance, Contratación y Derecho Público</title>
 <meta name="description" content="Asesoría jurídica virtual para particulares y PYMES en toda Colombia: contratación estatal, demandas contra el Estado, sociedades, laboral y compliance. Los abogados de las arepas.">
@@ -33,7 +36,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;600;700&display=swap"></noscript>
-<link rel="stylesheet" href="styles.css?v=20261221i">
+<link rel="stylesheet" href="styles.css?v=20261221j">
 <script>
 if('IntersectionObserver' in window)document.documentElement.classList.add('js');
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
@@ -252,17 +255,18 @@ addEventListener('load',function(){setTimeout(function(){var s=document.createEl
     const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});
     document.querySelectorAll('.sec-head,.svc,.reel,.steps li,.team__p,.form,.contact').forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=((i%3)*90)+'ms';io.observe(el)});
   }
-  const f=document.getElementById('form'),m=f.querySelector('.form__msg');
+  const f=document.getElementById('form'),m=f.querySelector('.form__msg');const t0=Date.now();
   f.addEventListener('submit',async e=>{e.preventDefault();
     const d=Object.fromEntries(new FormData(f));
-    if(d._honey)return;
+    if(d._honey||Date.now()-t0<4000)return;
+    const last=+localStorage.getItem('mc_envio')||0;if(Date.now()-last<60000){m.textContent='Ya recibimos tu mensaje. Si necesitas algo más, espera un minuto o escríbenos por WhatsApp.';return}
     if(!d.nombre.trim()||!d.mensaje.trim()){m.textContent='Escribe tu nombre y tu mensaje.';return}
     if(!d.email.trim()&&!d.whatsapp.trim()){m.textContent='Déjanos un correo o un WhatsApp para responderte.';return}
     if(!d.autorizacion){m.textContent='Necesitamos tu autorización para usar tus datos y responderte.';return}
     const b=f.querySelector('button');b.disabled=true;m.textContent='Enviando…';
     const body=new URLSearchParams({'entry.1247278329':d.nombre,'entry.872136025':d.email,'entry.1570155962':d.whatsapp,'entry.831431218':d.tema,'entry.1489165876':d.mensaje,'entry.2024833620':'Sí autoriza (Ley 1581 de 2012)'});
     try{await fetch(f.action,{method:'POST',mode:'no-cors',body});
-      f.reset();m.textContent='¡Listo! Recibimos tu mensaje y te responderemos pronto.';gtag('event','generate_lead',{tema:d.tema});
+      localStorage.setItem('mc_envio',Date.now());f.reset();m.textContent='¡Listo! Recibimos tu mensaje y te responderemos pronto.';gtag('event','generate_lead',{tema:d.tema});
     }catch(err){m.textContent='No se pudo enviar. Escríbenos por WhatsApp al 312 527 6704.'}
     b.disabled=false});
 }
