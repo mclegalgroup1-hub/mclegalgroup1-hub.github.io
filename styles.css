@@ -364,3 +364,5 @@ html{scroll-padding-top:108px}
   .hero{padding-top:112px}
   .legal{padding-top:120px}
 }
+.foot__ico{border:1.5px solid rgba(238,233,226,.28);background:rgba(238,233,226,.07)}
+.foot__redes a:hover .foot__ico{border-color:#EEE9E2;background:#EEE9E2;color:#07222A}
