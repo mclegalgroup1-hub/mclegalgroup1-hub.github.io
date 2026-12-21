@@ -329,3 +329,16 @@ h2{font-size:clamp(34px,4.6vw,54px);margin:14px 0 28px}
   .team__p figcaption{padding:20px 20px 22px}
   .team__p strong{font-size:20px}
 }
+
+/* redes en el pie */
+.foot__redes{list-style:none;padding:0;margin:6px 0 22px;display:flex;flex-wrap:wrap;justify-content:center;gap:18px 26px}
+.foot__redes a{display:flex;flex-direction:column;align-items:center;gap:9px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);transition:color .2s}
+.foot__ico{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--naranja);color:var(--ink);background:rgba(230,92,1,.06);transition:background .2s,color .2s,transform .2s}
+.foot__ico svg{width:22px;height:22px}
+.foot__redes a:hover{color:var(--ink)}
+.foot__redes a:hover .foot__ico{background:var(--naranja2);border-color:var(--naranja2);color:#fff;transform:translateY(-3px)}
+@media (max-width:560px){
+  .foot__redes{gap:16px 10px;display:grid;grid-template-columns:repeat(3,1fr);width:100%;max-width:330px}
+  .foot__ico{width:48px;height:48px}
+  .foot__redes a{font-size:11px;letter-spacing:.08em}
+}
