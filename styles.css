@@ -369,3 +369,5 @@ html{scroll-padding-top:108px}
 
 /* Safari/iPhone: la foto no debe estirarse sobre el texto en una columna */
 @media (max-width:860px){.team__p{grid-template-rows:auto auto;align-items:start}.team__p>img{height:auto;min-height:0;display:block}}
+/* lo mismo para tablets (861-1180 px), donde la tarjeta también va en una columna */
+@media (max-width:1180px){.team__p{grid-template-rows:auto auto;align-items:start}.team__p>img{height:auto;min-height:0;display:block}}
