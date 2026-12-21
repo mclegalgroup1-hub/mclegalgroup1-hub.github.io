@@ -342,3 +342,25 @@ h2{font-size:clamp(34px,4.6vw,54px);margin:14px 0 28px}
   .foot__ico{width:48px;height:48px}
   .foot__redes a{font-size:11px;letter-spacing:.08em}
 }
+
+/* cabecera más grande para que se lea el lema del logo */
+html{scroll-padding-top:108px}
+.top__in{height:108px}
+.top__logo img{height:84px}
+.hero{padding-top:164px}
+.legal{padding-top:170px}
+@media (max-width:860px){
+  html{scroll-padding-top:90px}
+  .top__in{height:90px}
+  .top__logo img{height:68px}
+  .top__nav{top:90px}
+  .hero{padding-top:130px}
+}
+@media (max-width:560px){
+  html{scroll-padding-top:82px}
+  .top__in{height:82px;padding:0 14px}
+  .top__logo img{height:58px}
+  .top__nav{top:82px}
+  .hero{padding-top:112px}
+  .legal{padding-top:120px}
+}
