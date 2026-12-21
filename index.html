@@ -8,6 +8,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://mclegalgroup1-hub.github.io/">
 <meta name="theme-color" content="#07222A">
+<meta name="google-site-verification" content="VN9ig4hOyeWXkqXRrXvw0hvMor-S6W2by0-lsgZiYLM">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -33,6 +34,11 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;600;700&display=swap"></noscript>
 <link rel="stylesheet" href="styles.css">
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-DC8HP4112G');
+addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-DC8HP4112G';document.head.appendChild(s)},1200)});
+</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"LegalService","@id":"https://mclegalgroup1-hub.github.io/#firma","name":"MC Legal Group","alternateName":"Los abogados de las arepas","slogan":"Arepas, casos y soluciones","description":"Asesoría jurídica virtual para particulares y PYMES en toda Colombia: compliance, contratación estatal, litigio contra el Estado, derecho societario y laboral.","url":"https://mclegalgroup1-hub.github.io/","logo":"https://mclegalgroup1-hub.github.io/apple-touch-icon.png","image":"https://mclegalgroup1-hub.github.io/og.jpg","telephone":"+57 312 527 6704","email":"mclegalgroup1@gmail.com","priceRange":"$$","address":{"@type":"PostalAddress","addressLocality":"Yopal","addressRegion":"Casanare","addressCountry":"CO"},"areaServed":{"@type":"Country","name":"Colombia"},"availableLanguage":"es","knowsAbout":["Compliance","Contratación estatal","Derecho público","Reparación directa","Derecho societario","Derecho laboral","Protección de datos personales","SAGRILAFT","Programa de Transparencia y Ética Empresarial"],"founder":[{"@type":"Person","name":"Camilo Andrés Marín Ramón"},{"@type":"Person","name":"Juan Andrés Pérez Cotes","jobTitle":"Abogado"}],"contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+57 312 527 6704","areaServed":"CO","availableLanguage":"es"},"sameAs":["https://www.instagram.com/mclegalgroup"]},
@@ -167,13 +173,37 @@
       <h2>Hablemos de <em>tu caso.</em></h2>
       <p>Cuéntanos qué necesitas y te respondemos con una propuesta concreta.</p>
       <a class="btn" href="https://wa.me/573125276704?text=Hola%2C%20quiero%20solicitar%20una%20asesor%C3%ADa" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
-    </div>
     <ul class="contact">
       <li><small>WhatsApp</small><a href="https://wa.me/573125276704" target="_blank" rel="noopener">312 527 6704</a></li>
       <li><small>Correo</small><a href="mailto:mclegalgroup1@gmail.com">mclegalgroup1@gmail.com</a></li>
       <li><small>Instagram</small><a href="https://www.instagram.com/mclegalgroup" target="_blank" rel="noopener">@mclegalgroup</a></li>
       <li><small>Cobertura</small><span>Atención virtual en toda Colombia · Sede en Yopal, Casanare</span></li>
     </ul>
+    </div>
+    <form class="form" id="form" action="https://formsubmit.co/mclegalgroup1@gmail.com" method="POST" novalidate>
+      <h3>Escríbenos tu caso</h3>
+      <p class="form__sub">Te respondemos por el medio que prefieras.</p>
+      <label>Nombre<input name="nombre" autocomplete="name" required maxlength="120"></label>
+      <div class="form__row">
+        <label>Correo<input type="email" name="email" autocomplete="email" maxlength="160"></label>
+        <label>WhatsApp<input type="tel" name="whatsapp" autocomplete="tel" inputmode="tel" maxlength="30"></label>
+      </div>
+      <label>Tema
+        <select name="tema">
+          <option>Contratación estatal</option>
+          <option>Corporativo y societario</option>
+          <option>Litigio contra el Estado</option>
+          <option>Laboral y seguridad social</option>
+          <option>Compliance</option>
+          <option selected>No estoy seguro</option>
+        </select>
+      </label>
+      <label>¿Qué necesitas?<textarea name="mensaje" rows="5" required maxlength="3000"></textarea></label>
+      <input type="text" name="_honey" class="form__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="form__ok"><input type="checkbox" name="autorizacion" value="Sí" required><span>Autorizo a MC Legal Group a usar mis datos solo para responder esta solicitud (Ley 1581 de 2012).</span></label>
+      <button class="btn" type="submit">Enviar mensaje</button>
+      <p class="form__msg" role="status" aria-live="polite"></p>
+    </form>
   </div>
 </section>
 </main>
@@ -196,6 +226,27 @@
   b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
   n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');b.setAttribute('aria-expanded',false)}));
   document.getElementById('y').textContent=new Date().getFullYear();
+  document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const h=a.getAttribute('href')||'';
+    if(h.includes('wa.me'))gtag('event','contacto_whatsapp',{ubicacion:(a.closest('section,header,footer')||{}).id||a.className});
+    else if(h.startsWith('mailto:'))gtag('event','contacto_correo');
+    else if(h.includes('instagram.com'))gtag('event','ver_instagram',{video:(a.querySelector('span')||{}).textContent||'perfil'});});
+  const f=document.getElementById('form'),m=f.querySelector('.form__msg');
+  f.addEventListener('submit',async e=>{e.preventDefault();
+    const d=Object.fromEntries(new FormData(f));
+    if(d._honey)return;
+    if(!d.nombre.trim()||!d.mensaje.trim()){m.textContent='Escribe tu nombre y tu mensaje.';return}
+    if(!d.email.trim()&&!d.whatsapp.trim()){m.textContent='Déjanos un correo o un WhatsApp para responderte.';return}
+    if(!d.autorizacion){m.textContent='Necesitamos tu autorización para usar tus datos y responderte.';return}
+    const b=f.querySelector('button');b.disabled=true;m.textContent='Enviando…';
+    const body={nombre:d.nombre,email:d.email,whatsapp:d.whatsapp,tema:d.tema,mensaje:d.mensaje,autorizacion:d.autorizacion,
+      _subject:'Nueva consulta desde la página web: '+d.tema,_template:'table',_captcha:'false'};
+    if(d.email)body._replyto=d.email;
+    try{const r=await fetch('https://formsubmit.co/ajax/mclegalgroup1@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)});
+      const j=await r.json().catch(()=>({}));
+      if(!r.ok||String(j.success)==='false')throw new Error(j.message||r.status);
+      f.reset();m.textContent='¡Listo! Recibimos tu mensaje y te responderemos pronto.';gtag('event','generate_lead',{tema:d.tema});
+    }catch(err){m.textContent='No se pudo enviar. Escríbenos por WhatsApp al 312 527 6704.'}
+    b.disabled=false});
 }
 </script>
 </body>
